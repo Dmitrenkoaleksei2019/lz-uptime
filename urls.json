@@ -1,0 +1,6 @@
+[
+  {"name": "Головна", "url": "https://ligazakon.net/", "min_bytes": 5000, "must_contain": "LIGA"},
+  {"name": "Каталог", "url": "https://ligazakon.net/catalog", "min_bytes": 5000, "must_contain": "ЄДРПОУ"},
+  {"name": "Досьє (Нова Пошта)", "url": "https://ligazakon.net/catalog/id-31316718-nova-poshta", "min_bytes": 5000, "must_contain": "31316718"},
+  {"name": "Лендинг", "url": "https://ligazakon.net/ВСТАВИТИ-URL-ЛЕНДИНГУ", "min_bytes": 5000}
+]
